@@ -1,0 +1,4 @@
+[core]
+    remote = remote-wine
+['remote "remote-wine"']
+    url = s3://mlops-dvc-bucket-1
